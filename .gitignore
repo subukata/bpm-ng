@@ -1,0 +1,6 @@
+__pycache__/
+.venv*/
+dataset/
+manuscript/
+experiments/rev1/data_cache/
+experiments/rev1/figures/png/

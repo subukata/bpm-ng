@@ -1,0 +1,403 @@
+{
+  "run_id": "20261212_160609_e7_memory",
+  "updates": 2000,
+  "configurations": [
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "Exact NG [cut]",
+      "method": "ng",
+      "tau": null,
+      "cut": true,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "Exact NG",
+      "method": "ng",
+      "tau": null,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "BPM-NG tau=0.1 [cut]",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": true,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "BPM-NG tau=0.1",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "IPW-ODKM",
+      "method": "ipw_odkm",
+      "tau": null,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "Exact NG [cut]",
+      "method": "ng",
+      "tau": null,
+      "cut": true,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "Exact NG",
+      "method": "ng",
+      "tau": null,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "BPM-NG tau=0.1 [cut]",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": true,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "BPM-NG tau=0.1",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "IPW-ODKM",
+      "method": "ipw_odkm",
+      "tau": null,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "Exact NG [cut]",
+      "method": "ng",
+      "tau": null,
+      "cut": true,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "Exact NG",
+      "method": "ng",
+      "tau": null,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "BPM-NG tau=0.1 [cut]",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": true,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "BPM-NG tau=0.1",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "IPW-ODKM",
+      "method": "ipw_odkm",
+      "tau": null,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "Exact NG [cut]",
+      "method": "ng",
+      "tau": null,
+      "cut": true,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "Exact NG",
+      "method": "ng",
+      "tau": null,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "BPM-NG tau=0.1 [cut]",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": true,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "BPM-NG tau=0.1",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "IPW-ODKM",
+      "method": "ipw_odkm",
+      "tau": null,
+      "cut": false,
+      "top_k": null
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "Truncated NG K=15",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 15
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "PDE truncated NG K=15",
+      "method": "pde_truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 15
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "Truncated NG K=25",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 25
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "PDE truncated NG K=25",
+      "method": "pde_truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 25
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "Truncated NG K=49",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 49
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "PDE truncated NG K=49",
+      "method": "pde_truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 49
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "Truncated NG K=73",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 73
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "PDE truncated NG K=73",
+      "method": "pde_truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 73
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "Truncated NG K=15",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 15
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "Truncated NG K=25",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 25
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "Truncated NG K=49",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 49
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "Truncated NG K=73",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 73
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "Truncated NG K=15",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 15
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "PDE truncated NG K=15",
+      "method": "pde_truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 15
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "Truncated NG K=25",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 25
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "PDE truncated NG K=25",
+      "method": "pde_truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 25
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "Truncated NG K=49",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 49
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "PDE truncated NG K=49",
+      "method": "pde_truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 49
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "Truncated NG K=73",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 73
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "PDE truncated NG K=73",
+      "method": "pde_truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 73
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "Truncated NG K=15",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 15
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "Truncated NG K=25",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 25
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "Truncated NG K=49",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 49
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "Truncated NG K=73",
+      "method": "truncated_ng",
+      "tau": null,
+      "cut": false,
+      "top_k": 73
+    }
+  ],
+  "protocol": "rev1/timing/memory.py docstring; experiments/PLAN.md E7"
+}

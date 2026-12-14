@@ -1,0 +1,57 @@
+factor,level,tau,median,q25,q75,panel,metric,method
+C,128,0.0,57450.0,55750.0,59400.0,a,update_time_ns,
+C,128,0.25,81300.0,79275.0,83825.0,a,update_time_ns,
+C,128,0.5,92700.0,90550.0,95325.0,a,update_time_ns,
+C,128,0.75,102400.0,99975.0,106025.0,a,update_time_ns,
+C,128,1.0,85000.0,84200.0,86725.0,a,update_time_ns,
+C,512,0.0,74150.0,69800.0,78500.0,a,update_time_ns,
+C,512,0.25,154000.0,149550.0,162375.0,a,update_time_ns,
+C,512,0.5,201150.0,195475.0,207750.0,a,update_time_ns,
+C,512,0.75,247050.0,243575.0,257600.0,a,update_time_ns,
+C,512,1.0,231750.0,227975.0,239875.0,a,update_time_ns,
+C,2048,0.0,144600.0,132225.0,162275.0,a,update_time_ns,
+C,2048,0.25,474100.0,459775.0,489500.0,a,update_time_ns,
+C,2048,0.5,687950.0,665625.0,710300.0,a,update_time_ns,
+C,2048,0.75,905050.0,886075.0,922775.0,a,update_time_ns,
+C,2048,1.0,1977950.0,1948325.0,1999775.0,a,update_time_ns,
+C,8192,0.0,361200.0,337525.0,380400.0,a,update_time_ns,
+C,8192,0.25,2050850.0,2014950.0,2101550.0,a,update_time_ns,
+C,8192,0.5,5778500.0,5655425.0,5875050.0,a,update_time_ns,
+C,8192,0.75,7677150.0,7581475.0,7793725.0,a,update_time_ns,
+C,8192,1.0,9336550.0,9232500.0,9483725.0,a,update_time_ns,
+d,4,0.0,94650.0,89775.0,102100.0,b,update_time_ns,
+d,4,0.25,339600.0,332800.0,348500.0,b,update_time_ns,
+d,4,0.5,490350.0,482650.0,501300.0,b,update_time_ns,
+d,4,0.75,624100.0,614300.0,637500.0,b,update_time_ns,
+d,4,1.0,658900.0,648650.0,673100.0,b,update_time_ns,
+d,32,0.0,153500.0,136100.0,164525.0,b,update_time_ns,
+d,32,0.25,474850.0,458800.0,494400.0,b,update_time_ns,
+d,32,0.5,686100.0,670625.0,714875.0,b,update_time_ns,
+d,32,0.75,906350.0,889525.0,931250.0,b,update_time_ns,
+d,32,1.0,1584700.0,1567300.0,1612800.0,b,update_time_ns,
+d,128,0.0,263550.0,238025.0,279000.0,b,update_time_ns,
+d,128,0.25,1145900.0,1098725.0,1180575.0,b,update_time_ns,
+d,128,0.5,4251500.0,4187800.0,4319700.0,b,update_time_ns,
+d,128,0.75,5736400.0,5669575.0,5824425.0,b,update_time_ns,
+d,128,1.0,7097700.0,6993125.0,7148050.0,b,update_time_ns,
+d,512,0.0,708850.0,646250.0,776350.0,b,update_time_ns,
+d,512,0.25,9205100.0,9024500.0,9413125.0,b,update_time_ns,
+d,512,0.5,14814850.0,14574625.0,15040775.0,b,update_time_ns,
+d,512,0.75,20449300.0,20309500.0,20664375.0,b,update_time_ns,
+d,512,1.0,26105750.0,26002800.0,26269625.0,b,update_time_ns,
+C,128,,81550.0,80375.0,82325.0,a,direct_baseline_update_time_ns,Exact NG
+C,128,,55000.0,53575.0,58025.0,a,direct_baseline_update_time_ns,IPW-ODKM
+C,512,,229200.0,225600.0,233625.0,a,direct_baseline_update_time_ns,Exact NG
+C,512,,71450.0,68625.0,75925.0,a,direct_baseline_update_time_ns,IPW-ODKM
+C,2048,,1975950.0,1943150.0,2009475.0,a,direct_baseline_update_time_ns,Exact NG
+C,2048,,147150.0,132825.0,158600.0,a,direct_baseline_update_time_ns,IPW-ODKM
+C,8192,,9387500.0,9227675.0,9512375.0,a,direct_baseline_update_time_ns,Exact NG
+C,8192,,359700.0,334850.0,370350.0,a,direct_baseline_update_time_ns,IPW-ODKM
+d,4,,653100.0,639750.0,671475.0,b,direct_baseline_update_time_ns,Exact NG
+d,4,,93900.0,89050.0,98225.0,b,direct_baseline_update_time_ns,IPW-ODKM
+d,32,,1551450.0,1533725.0,1583025.0,b,direct_baseline_update_time_ns,Exact NG
+d,32,,138850.0,126150.0,155900.0,b,direct_baseline_update_time_ns,IPW-ODKM
+d,128,,7047800.0,6983175.0,7126700.0,b,direct_baseline_update_time_ns,Exact NG
+d,128,,260950.0,239750.0,275625.0,b,direct_baseline_update_time_ns,IPW-ODKM
+d,512,,26137150.0,26002575.0,26272875.0,b,direct_baseline_update_time_ns,Exact NG
+d,512,,696000.0,652375.0,747300.0,b,direct_baseline_update_time_ns,IPW-ODKM

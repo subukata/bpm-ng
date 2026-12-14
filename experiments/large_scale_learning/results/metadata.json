@@ -1,0 +1,136 @@
+{
+  "created_at_utc": "2026-07-29T11:55:27.688408+00:00",
+  "configuration": {
+    "claim": "At C=2048 and d=32, BPM-NG reduces wall-clock learning time while preserving the fixed-lambda NG objective.",
+    "statistical_unit": "paired random seed",
+    "dataset": "Thirty-two equally weighted 32D Gaussians with fixed centers of norm 8 and coordinate standard deviation 0.6.",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "updates": 12000,
+    "evaluation_samples": 256,
+    "initial_pool_samples": 4096,
+    "n_prototypes": 2048,
+    "dimension": 32,
+    "components": 32,
+    "learning_rate": {
+      "schedule": "geometric",
+      "start": 0.08,
+      "end": 0.01
+    },
+    "learning_rate_sensitivity": {
+      "multipliers": [
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0
+      ],
+      "methods": [
+        "Exact NG",
+        "BPM-NG tau=0.25",
+        "Scale-corrected Subsampled NG tau=0.25"
+      ],
+      "note": "The 2x, 4x, 8x, and 16x schedules intentionally exceed the common sufficient one-step stability bound at early updates."
+    },
+    "neighborhood_scale": 8.0,
+    "effective_neighborhood_scale_diagnostic": {
+      "candidate_probability": 0.33812732306155346,
+      "effective_scale": 24.66587997319207,
+      "method": "Exact NG lambda_eff",
+      "update_scale": 24.66587997319207,
+      "objective_scale": 8.0,
+      "runtime_used_for_comparison": false
+    },
+    "taus": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "diagnostic_tau": 0.25,
+    "pareto_representative_rule": "Among interior tau values, choose the median point with the largest perpendicular distance from the line joining the tau=0 and tau=1 endpoint medians after separately normalizing speedup and retained objective reduction to their endpoint ranges.",
+    "methods": [
+      "Exact NG",
+      "BPM-NG tau=0",
+      "BPM-NG tau=0.05",
+      "BPM-NG tau=0.1",
+      "BPM-NG tau=0.15",
+      "BPM-NG tau=0.2",
+      "BPM-NG tau=0.25",
+      "BPM-NG tau=0.5",
+      "BPM-NG tau=0.75",
+      "BPM-NG tau=1",
+      "Subsampled NG tau=0.25",
+      "Scale-corrected Subsampled NG tau=0.25",
+      "Exact NG lambda_eff"
+    ],
+    "paired_candidate_streams": "Candidate methods at the same tau use the same random seed; all tau levels use matched data and initialization.",
+    "shared_initialization_input_order_and_schedule": true,
+    "runtime_measurement": "Sum of wall-clock durations of learning updates; checkpoint evaluation is excluded.",
+    "runtime_order": "The baseline method order is shifted cyclically by one configuration across successive paired seeds.",
+    "master_seed": 20260724
+  },
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cpu_brand": "Intel(R) Core(TM) i7-14700",
+    "machine": "AMD64",
+    "physical_cpu_cores": 20,
+    "logical_cpu_cores": 28,
+    "memory_gib": 31.677318572998047,
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 24,
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 28
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 24,
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ],
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "python_gc_enabled": true
+  },
+  "git": {
+    "commit": "575f68144d124b7cfcb7a21997bc4dd48cdf9e55",
+    "dirty": true
+  }
+}

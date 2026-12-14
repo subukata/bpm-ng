@@ -1,0 +1,17 @@
+{
+ "mode": {
+  "flush_subnormals": true,
+  "probe_protocol": 2,
+  "probe": {
+   "numpy_ftz": true,
+   "openblas_ftz": true,
+   "numba_workers_ftz": true,
+   "numpy_daz": true,
+   "openblas_daz": true,
+   "numba_workers_daz": true
+  },
+  "numba_threading_layer": "omp",
+  "numba_threads": 1
+ },
+ "processor_end": 8
+}

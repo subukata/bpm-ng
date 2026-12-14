@@ -1,0 +1,105 @@
+{
+  "created_at_utc": "2026-07-29T11:24:25.261713+00:00",
+  "configuration": {
+    "claim": "BPM-NG and scale-corrected subsampled NG separate overall update shrinkage from the effective-neighborhood distortion in end-to-end learning.",
+    "statistical_unit": "paired random seed and train/test split",
+    "datasets": {
+      "synthetic": "Eight equally weighted 8D Gaussians with fixed centers and standard deviation 0.6.",
+      "digits": "scikit-learn handwritten digits, stratified 75/25 split, features divided by 16."
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "updates": 12000,
+    "n_prototypes": 32,
+    "learning_rate": {
+      "schedule": "geometric",
+      "start": 0.08,
+      "end": 0.01
+    },
+    "neighborhood_scale": 8.0,
+    "methods": [
+      "OKM",
+      "ODKM",
+      "IPW-ODKM",
+      "BPM-NG tau=0",
+      "BPM-NG tau=0.25",
+      "BPM-NG tau=0.5",
+      "BPM-NG tau=0.75",
+      "BPM-NG tau=1",
+      "Subsampled NG tau=0",
+      "Subsampled NG tau=0.25",
+      "Subsampled NG tau=0.5",
+      "Subsampled NG tau=0.75",
+      "Subsampled NG tau=1",
+      "Scale-corrected Subsampled NG tau=0",
+      "Scale-corrected Subsampled NG tau=0.25",
+      "Scale-corrected Subsampled NG tau=0.5",
+      "Scale-corrected Subsampled NG tau=0.75",
+      "Scale-corrected Subsampled NG tau=1",
+      "Exact NG"
+    ],
+    "paired_candidate_streams_for_bpm_and_subsampled_ng": true,
+    "scale_correction": "Scale-corrected subsampled NG divides every candidate-rank NG weight by q=p_cand(tau).",
+    "shared_initialization_input_order_and_schedule": true,
+    "runtime_measurement": "Sum of wall-clock durations of learning updates; checkpoint evaluation is excluded.",
+    "peak_memory_measurement": "Peak Python-traced allocation during one representative update; dataset and evaluation storage are excluded.",
+    "master_seed": 20260724
+  },
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cpu_brand": "Intel(R) Core(TM) i7-14700",
+    "machine": "AMD64",
+    "physical_cpu_cores": 20,
+    "logical_cpu_cores": 28,
+    "memory_gib": 31.677318572998047,
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 24,
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 28
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 24,
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ],
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "python_gc_enabled": true
+  },
+  "git": {
+    "commit": "575f68144d124b7cfcb7a21997bc4dd48cdf9e55",
+    "dirty": true
+  }
+}

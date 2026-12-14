@@ -1,0 +1,138 @@
+{
+ "mode": {
+  "flush_subnormals": true,
+  "probe_protocol": 2,
+  "probe": {
+   "numpy_ftz": true,
+   "openblas_ftz": true,
+   "numba_workers_ftz": true,
+   "numpy_daz": true,
+   "openblas_daz": true,
+   "numba_workers_daz": true
+  },
+  "numba_threading_layer": "omp",
+  "numba_threads": 1
+ },
+ "rows": [
+  {
+   "batch": 32,
+   "samples": 32,
+   "warm": 0,
+   "label": "IPW-ODKM",
+   "median_us": 73.665625,
+   "learning_us": 51.67629523809524,
+   "fixed_over_learning": 1.4255206310860777,
+   "processor": 8
+  },
+  {
+   "batch": 32,
+   "samples": 32,
+   "warm": 0,
+   "label": "BPM-NG tau=0.1 [cut]",
+   "median_us": 121.2671875,
+   "learning_us": 98.44382476190476,
+   "fixed_over_learning": 1.2318414871963335,
+   "processor": 8
+  },
+  {
+   "batch": 32,
+   "samples": 32,
+   "warm": 0,
+   "label": "Truncated NG K=294",
+   "median_us": 467.2171875,
+   "learning_us": 434.4445714285714,
+   "fixed_over_learning": 1.0754356671178176,
+   "processor": 8
+  },
+  {
+   "batch": 32,
+   "samples": 32,
+   "warm": 64,
+   "label": "IPW-ODKM",
+   "median_us": 51.45,
+   "learning_us": 51.67629523809524,
+   "fixed_over_learning": 0.9956209082510153,
+   "processor": 8
+  },
+  {
+   "batch": 32,
+   "samples": 32,
+   "warm": 64,
+   "label": "BPM-NG tau=0.1 [cut]",
+   "median_us": 98.7359375,
+   "learning_us": 98.44382476190476,
+   "fixed_over_learning": 1.0029673038283686,
+   "processor": 8
+  },
+  {
+   "batch": 32,
+   "samples": 32,
+   "warm": 64,
+   "label": "Truncated NG K=294",
+   "median_us": 443.8765625,
+   "learning_us": 434.4445714285714,
+   "fixed_over_learning": 1.0217104590360369,
+   "processor": 8
+  },
+  {
+   "batch": 128,
+   "samples": 16,
+   "warm": 64,
+   "label": "IPW-ODKM",
+   "median_us": 51.56875,
+   "learning_us": 51.67629523809524,
+   "fixed_over_learning": 0.9979188671014488,
+   "processor": 8
+  },
+  {
+   "batch": 128,
+   "samples": 16,
+   "warm": 64,
+   "label": "BPM-NG tau=0.1 [cut]",
+   "median_us": 98.796875,
+   "learning_us": 98.44382476190476,
+   "fixed_over_learning": 1.0035863116752028,
+   "processor": 8
+  },
+  {
+   "batch": 128,
+   "samples": 16,
+   "warm": 64,
+   "label": "Truncated NG K=294",
+   "median_us": 433.68359375,
+   "learning_us": 434.4445714285714,
+   "fixed_over_learning": 0.998248389487135,
+   "processor": 8
+  },
+  {
+   "batch": 2048,
+   "samples": 2,
+   "warm": 0,
+   "label": "IPW-ODKM",
+   "median_us": 52.142919921875,
+   "learning_us": 51.67629523809524,
+   "fixed_over_learning": 1.009029762710926,
+   "processor": 8
+  },
+  {
+   "batch": 2048,
+   "samples": 2,
+   "warm": 0,
+   "label": "BPM-NG tau=0.1 [cut]",
+   "median_us": 99.1581787109375,
+   "learning_us": 98.44382476190476,
+   "fixed_over_learning": 1.0072564627670701,
+   "processor": 8
+  },
+  {
+   "batch": 2048,
+   "samples": 2,
+   "warm": 0,
+   "label": "Truncated NG K=294",
+   "median_us": 437.83056640625,
+   "learning_us": 434.4445714285714,
+   "fixed_over_learning": 1.0077938480541822,
+   "processor": 8
+  }
+ ]
+}

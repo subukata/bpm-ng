@@ -1,0 +1,13 @@
+{
+ "inputs": 64,
+ "taus": [
+  0.05,
+  0.1,
+  0.25,
+  0.5
+ ],
+ "e4_run": "20261211_171906_e4_full",
+ "e2b_run": "20261211_184905_e2b_full",
+ "timing_run": "20261212_115745_night2_full",
+ "note": "no target (the author, 2026-12-12); supersedes 20261212_122104_t7"
+}

@@ -1,0 +1,25 @@
+{"unit": "e3tune_wide/synthetic-large/Truncated NG K=15", "status": "done", "seconds": 57.24981927871704, "pid": 5516}
+{"unit": "e3tune_wide/synthetic-large/Truncated NG K=49", "status": "done", "seconds": 65.6326744556427, "pid": 20912}
+{"unit": "e3tune_wide/birch2/Truncated NG K=15", "status": "done", "seconds": 99.74030876159668, "pid": 36036}
+{"unit": "e3tune_wide/birch1/Truncated NG K=15", "status": "done", "seconds": 100.64546251296997, "pid": 16160}
+{"unit": "e3tune_wide/synthetic-large/Exact NG", "status": "done", "seconds": 120.26964807510376, "pid": 11012}
+{"unit": "e3tune_wide/birch2/Truncated NG K=49", "status": "done", "seconds": 156.6793134212494, "pid": 35476}
+{"unit": "e3tune_wide/birch1/Truncated NG K=49", "status": "done", "seconds": 157.01427102088928, "pid": 37776}
+{"unit": "e3tune_wide/synthetic-large/BPM-NG tau=0.25", "status": "done", "seconds": 65.35669136047363, "pid": 16160}
+{"unit": "e3tune_wide/synthetic-large/Scaled Sub-NG tau=0.25", "status": "done", "seconds": 100.02646684646606, "pid": 36036}
+{"unit": "e3tune_wide/synthetic-large/Exact NG lambda_eff", "status": "done", "seconds": 204.1363444328308, "pid": 35892}
+{"unit": "e3tune_wide/synthetic-large/BPM-NG tau=0.1", "status": "done", "seconds": 43.008385181427, "pid": 36036}
+{"unit": "e3tune_wide/birch1/BPM-NG tau=0.25", "status": "done", "seconds": 261.34545969963074, "pid": 12596}
+{"unit": "e3tune_wide/synthetic-large/Scaled Sub-NG tau=0.1", "status": "done", "seconds": 63.8774790763855, "pid": 35892}
+{"unit": "e3tune_wide/birch1/BPM-NG tau=0.1", "status": "done", "seconds": 151.39252185821533, "pid": 11012}
+{"unit": "e3tune_wide/synthetic-large/IPW-ODKM", "status": "done", "seconds": 29.13461399078369, "pid": 35892}
+{"unit": "e3tune_wide/birch1/IPW-ODKM", "status": "done", "seconds": 68.61995792388916, "pid": 36036}
+{"unit": "e3tune_wide/birch2/BPM-NG tau=0.1", "status": "done", "seconds": 155.00653743743896, "pid": 37776}
+{"unit": "e3tune_wide/birch2/IPW-ODKM", "status": "done", "seconds": 65.93685913085938, "pid": 12596}
+{"unit": "e3tune_wide/birch2/BPM-NG tau=0.25", "status": "done", "seconds": 265.3103041648865, "pid": 20912}
+{"unit": "e3tune_wide/birch1/Scaled Sub-NG tau=0.1", "status": "done", "seconds": 249.17637825012207, "pid": 35476}
+{"unit": "e3tune_wide/birch2/Scaled Sub-NG tau=0.1", "status": "done", "seconds": 247.1490454673767, "pid": 16160}
+{"unit": "e3tune_wide/birch1/Scaled Sub-NG tau=0.25", "status": "done", "seconds": 431.04520416259766, "pid": 32804}
+{"unit": "e3tune_wide/birch2/Exact NG", "status": "done", "seconds": 452.3530158996582, "pid": 17344}
+{"unit": "e3tune_wide/birch1/Exact NG", "status": "done", "seconds": 454.8494791984558, "pid": 38360}
+{"unit": "e3tune_wide/birch2/Scaled Sub-NG tau=0.25", "status": "done", "seconds": 419.2626175880432, "pid": 5516}

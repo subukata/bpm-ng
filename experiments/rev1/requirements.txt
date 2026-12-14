@@ -1,0 +1,16 @@
+# Environment of the revision experiments (revision 1).
+# The first six versions equal those recorded in the submitted results (large_scale_learning/results/metadata.json).
+# Create from experiments/ (Python 3.11):
+#   uv venv --python 3.11 .venv
+#   uv pip install --python .venv -r rev1/requirements.txt
+numpy==2.3.5
+scipy==1.17.0
+pandas==3.0.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+threadpoolctl==3.6.0
+psutil==7.2.2
+numba==0.63.1
+llvmlite==0.46.0
+optuna==4.7.0
+tabulate==0.10.0

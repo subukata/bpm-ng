@@ -1,0 +1,633 @@
+{
+  "theme": "tuning",
+  "stage": "d6",
+  "scale": "full",
+  "tuner": null,
+  "tune_run": null,
+  "plan": "experiments/PLAN.md 3.2, D6, E3, E12",
+  "search_space": {
+    "eta0": [
+      0.001,
+      2.0,
+      "log-uniform"
+    ],
+    "ratio": [
+      0.001,
+      1.0,
+      "log-uniform"
+    ],
+    "first_trial": {
+      "eta0": 0.08,
+      "ratio": 0.125
+    }
+  },
+  "budget": 40,
+  "validation_seeds": [
+    5000,
+    5001
+  ],
+  "objective": "mean final NG objective (lambda=8) of the validation problems; non-finite or above 10x initial counts as 10x initial",
+  "d6_rule": "per method, median over tuner seeds of the best value; a tuner is adopted if lower for both methods, otherwise Optuna",
+  "units": [
+    {
+      "key": "d6/optuna/t0/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/optuna/t0/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    },
+    {
+      "key": "d6/optuna/t1/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 1,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/optuna/t1/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 1,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    },
+    {
+      "key": "d6/optuna/t2/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 2,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/optuna/t2/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 2,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    },
+    {
+      "key": "d6/optuna/t3/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 3,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/optuna/t3/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 3,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    },
+    {
+      "key": "d6/optuna/t4/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 4,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/optuna/t4/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 4,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    },
+    {
+      "key": "d6/ubukit/t0/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/ubukit/t0/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    },
+    {
+      "key": "d6/ubukit/t1/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 1,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/ubukit/t1/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 1,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    },
+    {
+      "key": "d6/ubukit/t2/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 2,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/ubukit/t2/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 2,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    },
+    {
+      "key": "d6/ubukit/t3/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 3,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/ubukit/t3/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 3,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    },
+    {
+      "key": "d6/ubukit/t4/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 4,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001
+    },
+    {
+      "key": "d6/ubukit/t4/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "ubukit",
+      "tuner_seed": 4,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323
+    }
+  ]
+}

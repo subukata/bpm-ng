@@ -1,0 +1,31 @@
+{
+  "theme": "candidate_counts",
+  "stage": "e11",
+  "scale": "full",
+  "plan": "experiments/PLAN.md E11",
+  "n_prototypes": 2048,
+  "lambda": 8.0,
+  "units": [
+    {
+      "key": "e11/tau0",
+      "function": "experiments.rev1.candidate_counts.run:counts_unit",
+      "tau": 0.0,
+      "draws": 100000,
+      "cost": 1.0
+    },
+    {
+      "key": "e11/tau0.1",
+      "function": "experiments.rev1.candidate_counts.run:counts_unit",
+      "tau": 0.1,
+      "draws": 100000,
+      "cost": 1.0
+    },
+    {
+      "key": "e11/tau0.25",
+      "function": "experiments.rev1.candidate_counts.run:counts_unit",
+      "tau": 0.25,
+      "draws": 100000,
+      "cost": 1.0
+    }
+  ]
+}

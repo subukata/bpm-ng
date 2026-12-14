@@ -1,0 +1,15 @@
+{
+  "run_id": "20261212_115745_night2_full",
+  "scale": "full",
+  "stages": [
+    "n2a_warm",
+    "n2b_warm",
+    "n2a_cut_warm",
+    "n2b_cut_warm"
+  ],
+  "processes": 3,
+  "processor": 8,
+  "mode": "flush",
+  "protocol": "child.py docstring; experiments/PLAN.md section 6; .agents/skills/run-numerical-experiments/references/timing.md",
+  "order": "stage-major: every process of a stage before the next stage; one process at a time"
+}

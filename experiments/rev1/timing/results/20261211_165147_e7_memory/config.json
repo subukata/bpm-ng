@@ -1,0 +1,167 @@
+{
+  "run_id": "20261211_165147_e7_memory",
+  "updates": 500,
+  "configurations": [
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "Exact NG [cut]",
+      "method": "ng",
+      "tau": null,
+      "cut": true
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "Exact NG",
+      "method": "ng",
+      "tau": null,
+      "cut": false
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "BPM-NG tau=0.1 [cut]",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": true
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "BPM-NG tau=0.1",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": false
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numba",
+      "label": "IPW-ODKM",
+      "method": "ipw_odkm",
+      "tau": null,
+      "cut": false
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "Exact NG [cut]",
+      "method": "ng",
+      "tau": null,
+      "cut": true
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "Exact NG",
+      "method": "ng",
+      "tau": null,
+      "cut": false
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "BPM-NG tau=0.1 [cut]",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": true
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "BPM-NG tau=0.1",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": false
+    },
+    {
+      "data": "synthetic-large",
+      "engine": "numpy",
+      "label": "IPW-ODKM",
+      "method": "ipw_odkm",
+      "tau": null,
+      "cut": false
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "Exact NG [cut]",
+      "method": "ng",
+      "tau": null,
+      "cut": true
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "Exact NG",
+      "method": "ng",
+      "tau": null,
+      "cut": false
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "BPM-NG tau=0.1 [cut]",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": true
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "BPM-NG tau=0.1",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": false
+    },
+    {
+      "data": "digits70k",
+      "engine": "numba",
+      "label": "IPW-ODKM",
+      "method": "ipw_odkm",
+      "tau": null,
+      "cut": false
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "Exact NG [cut]",
+      "method": "ng",
+      "tau": null,
+      "cut": true
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "Exact NG",
+      "method": "ng",
+      "tau": null,
+      "cut": false
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "BPM-NG tau=0.1 [cut]",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": true
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "BPM-NG tau=0.1",
+      "method": "bpm",
+      "tau": 0.1,
+      "cut": false
+    },
+    {
+      "data": "digits70k",
+      "engine": "numpy",
+      "label": "IPW-ODKM",
+      "method": "ipw_odkm",
+      "tau": null,
+      "cut": false
+    }
+  ],
+  "protocol": "rev1/timing/memory.py docstring; experiments/PLAN.md E7"
+}

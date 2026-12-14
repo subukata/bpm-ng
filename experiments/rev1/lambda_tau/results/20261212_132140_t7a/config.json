@@ -1,0 +1,33 @@
+{
+ "sources": [
+  [
+   "Numba",
+   "n2a_cut_warm",
+   "20261212_115745_night2_full"
+  ],
+  [
+   "Numba",
+   "n2b_cut_warm",
+   "20261212_115745_night2_full"
+  ],
+  [
+   "NumPy",
+   "n1a_batch_cut",
+   "20261212_111634_night2_full"
+  ],
+  [
+   "NumPy",
+   "n1b_batch_cut",
+   "20261212_111634_night2_full"
+  ]
+ ],
+ "two_point_taus": [
+  0.05,
+  0.5
+ ],
+ "real_data": {
+  "C": 2048,
+  "lam": 8.0
+ },
+ "note": "no target (the author, 2026-12-12)"
+}

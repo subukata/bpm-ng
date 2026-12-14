@@ -1,0 +1,126 @@
+{
+ "mode": {
+  "flush_subnormals": true,
+  "probe_protocol": 2,
+  "probe": {
+   "numpy_ftz": true,
+   "openblas_ftz": true,
+   "numba_workers_ftz": true,
+   "numpy_daz": true,
+   "openblas_daz": true,
+   "numba_workers_daz": true
+  },
+  "numba_threading_layer": "omp",
+  "numba_threads": 1
+ },
+ "processor_start": 8,
+ "interleaved": {
+  "Exact NG": {
+   "median_us": 173.45,
+   "mean_us": 174.96875,
+   "n": 80
+  },
+  "IPW-ODKM": {
+   "median_us": 31.45,
+   "mean_us": 32.510000000000005,
+   "n": 80
+  },
+  "BPM-NG tau=0.1": {
+   "median_us": 77.0,
+   "mean_us": 78.71875000000001,
+   "n": 80
+  },
+  "Truncated NG K=15": {
+   "median_us": 58.8,
+   "mean_us": 59.55625000000001,
+   "n": 80
+  },
+  "BPM-NG tau=0.1 [cut]": {
+   "median_us": 54.349999999999994,
+   "mean_us": 54.5125,
+   "n": 80
+  }
+ },
+ "consecutive": {
+  "Exact NG": {
+   "median_us": 140.6,
+   "mean_us": 141.66,
+   "n": 2000
+  },
+  "IPW-ODKM": {
+   "median_us": 20.3,
+   "mean_us": 20.61725,
+   "n": 2000
+  },
+  "BPM-NG tau=0.1": {
+   "median_us": 66.1,
+   "mean_us": 66.48384999999999,
+   "n": 2000
+  },
+  "BPM-NG tau=0.1 [cut]": {
+   "median_us": 40.5,
+   "mean_us": 40.84035,
+   "n": 2000
+  },
+  "Truncated NG K=15": {
+   "median_us": 45.3,
+   "mean_us": 45.879400000000004,
+   "n": 2000
+  }
+ },
+ "stream": {
+  "Exact NG": {
+   "median_us": 164.5,
+   "mean_us": 165.5762,
+   "n": 2000
+  },
+  "IPW-ODKM": {
+   "median_us": 20.4,
+   "mean_us": 20.534599999999998,
+   "n": 2000
+  },
+  "BPM-NG tau=0.1": {
+   "median_us": 65.7,
+   "mean_us": 66.06,
+   "n": 2000
+  },
+  "BPM-NG tau=0.1 [cut]": {
+   "median_us": 40.5,
+   "mean_us": 40.9812,
+   "n": 2000
+  },
+  "Truncated NG K=15": {
+   "median_us": 46.4,
+   "mean_us": 46.823449999999994,
+   "n": 2000
+  }
+ },
+ "learning": {
+  "Exact NG": {
+   "median_us": 164.3,
+   "mean_us": 165.39508333333333,
+   "n": 12000
+  },
+  "IPW-ODKM": {
+   "median_us": 20.8,
+   "mean_us": 20.999924999999998,
+   "n": 12000
+  },
+  "BPM-NG tau=0.1": {
+   "median_us": 66.1,
+   "mean_us": 66.55444166666668,
+   "n": 12000
+  },
+  "BPM-NG tau=0.1 [cut]": {
+   "median_us": 40.8,
+   "mean_us": 41.178916666666666,
+   "n": 12000
+  },
+  "Truncated NG K=15": {
+   "median_us": 48.0,
+   "mean_us": 49.23806666666667,
+   "n": 12000
+  }
+ },
+ "processor_end": 8
+}

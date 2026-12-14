@@ -1,0 +1,31 @@
+"""Shared experiment settings."""
+
+from __future__ import annotations
+
+import numpy as np
+
+
+MASTER_SEED = 20260724
+TAU_GRID = np.array([0.0, 0.1, 0.25, 0.5, 0.75, 0.9, 1.0])
+
+FIXED_C = 64
+FIXED_D = 16
+FIXED_LAMBDA = 8.0
+
+MEAN_STATES = 20
+MEAN_CHECKPOINTS = np.array([10, 30, 100, 300, 1000, 3000, 10000])
+
+MSE_STATES = 16
+MSE_DRAWS = 2000
+
+EFFICIENCY_STATES = 16
+EFFICIENCY_DRAWS = 1000
+TIMING_REPETITIONS = 80
+
+ONLINE_SEEDS = tuple(range(8))
+ONLINE_UPDATES = 12000
+ONLINE_CHECKPOINTS = np.array([0, 500, 1000, 2000, 4000, 8000, 12000])
+ONLINE_TAUS = (0.0, 0.25, 0.5, 0.75, 1.0)
+
+SENSITIVITY_STATES = 12
+SENSITIVITY_DRAWS = 1500

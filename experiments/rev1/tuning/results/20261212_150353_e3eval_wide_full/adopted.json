@@ -1,0 +1,30 @@
+{
+ "rule": "per method, the tuning (first or wide) with the lower validation value",
+ "adopted": {
+  "synthetic-large/Truncated NG K=15": "20261212_150353_e3eval_wide_full",
+  "synthetic-large/Truncated NG K=49": "20261212_150353_e3eval_wide_full",
+  "birch2/Truncated NG K=15": "20261212_150353_e3eval_wide_full",
+  "birch1/Truncated NG K=15": "20261212_150353_e3eval_wide_full",
+  "synthetic-large/Exact NG": "20261212_150353_e3eval_wide_full",
+  "birch2/Truncated NG K=49": "20261211_204658_e3eval_full",
+  "birch1/Truncated NG K=49": "20261212_150353_e3eval_wide_full",
+  "synthetic-large/BPM-NG tau=0.25": "20261211_204658_e3eval_full",
+  "synthetic-large/Scaled Sub-NG tau=0.25": "20261211_204658_e3eval_full",
+  "synthetic-large/Exact NG lambda_eff": "20261212_150353_e3eval_wide_full",
+  "synthetic-large/BPM-NG tau=0.1": "20261211_204658_e3eval_full",
+  "birch1/BPM-NG tau=0.25": "20261212_150353_e3eval_wide_full",
+  "synthetic-large/Scaled Sub-NG tau=0.1": "20261211_204658_e3eval_full",
+  "birch1/BPM-NG tau=0.1": "20261211_204658_e3eval_full",
+  "synthetic-large/IPW-ODKM": "20261211_204658_e3eval_full",
+  "birch1/IPW-ODKM": "20261211_204658_e3eval_full",
+  "birch2/BPM-NG tau=0.1": "20261212_150353_e3eval_wide_full",
+  "birch2/IPW-ODKM": "20261211_204658_e3eval_full",
+  "birch2/BPM-NG tau=0.25": "20261212_150353_e3eval_wide_full",
+  "birch1/Scaled Sub-NG tau=0.1": "20261212_150353_e3eval_wide_full",
+  "birch2/Scaled Sub-NG tau=0.1": "20261212_150353_e3eval_wide_full",
+  "birch1/Scaled Sub-NG tau=0.25": "20261211_204658_e3eval_full",
+  "birch2/Exact NG": "20261212_150353_e3eval_wide_full",
+  "birch1/Exact NG": "20261211_204658_e3eval_full",
+  "birch2/Scaled Sub-NG tau=0.25": "20261211_204658_e3eval_full"
+ }
+}

@@ -1,0 +1,6 @@
+{"unit": "e3tune_add/birch2/BPM-NG tau=0.25", "status": "done", "seconds": 220.84163999557495, "pid": 27120}
+{"unit": "e3tune_add/birch1/BPM-NG tau=0.25", "status": "done", "seconds": 220.93735313415527, "pid": 29924}
+{"unit": "e3tune_add/worms_2/BPM-NG tau=0.25", "status": "done", "seconds": 232.82597708702087, "pid": 16524}
+{"unit": "e3tune_add/worms_64/BPM-NG tau=0.25", "status": "done", "seconds": 345.01394486427307, "pid": 31736}
+{"unit": "e3tune_add/fashion70k/BPM-NG tau=0.25", "status": "done", "seconds": 1343.9177551269531, "pid": 12620}
+{"unit": "e3tune_add/digits70k/BPM-NG tau=0.25", "status": "done", "seconds": 1344.4560570716858, "pid": 2180}

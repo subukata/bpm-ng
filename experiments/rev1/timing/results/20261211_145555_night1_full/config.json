@@ -1,0 +1,13 @@
+{
+  "run_id": "20261211_145555_night1_full",
+  "scale": "full",
+  "stages": [
+    "n1a_batch",
+    "n1b_batch"
+  ],
+  "processes": 3,
+  "processor": 8,
+  "mode": "flush",
+  "protocol": "child.py docstring; experiments/PLAN.md section 6; .agents/skills/run-numerical-experiments/references/timing.md",
+  "order": "stage-major: every process of a stage before the next stage; one process at a time"
+}

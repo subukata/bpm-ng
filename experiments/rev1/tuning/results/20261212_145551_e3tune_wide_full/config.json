@@ -1,0 +1,999 @@
+{
+  "theme": "tuning",
+  "stage": "e3tune_wide",
+  "scale": "full",
+  "tuner": "optuna",
+  "tune_run": null,
+  "plan": "experiments/PLAN.md 3.2, D6, E3, E12",
+  "search_space": {
+    "eta0": [
+      0.0001,
+      10.0,
+      "log-uniform"
+    ],
+    "ratio": [
+      0.0001,
+      1.0,
+      "log-uniform"
+    ],
+    "first_trial": {
+      "eta0": 0.08,
+      "ratio": 0.125
+    }
+  },
+  "budget": 40,
+  "validation_seeds": [
+    5000,
+    5001
+  ],
+  "objective": "mean final NG objective (lambda=8) of the validation problems; non-finite or above 10x initial counts as 10x initial",
+  "d6_rule": "per method, median over tuner seeds of the best value; a tuner is adopted if lower for both methods, otherwise Optuna",
+  "units": [
+    {
+      "key": "e3tune_wide/synthetic-large/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/synthetic-large/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/synthetic-large/Scaled Sub-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 16.18105763159323,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/synthetic-large/Scaled Sub-NG tau=0.25",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 26.591414692994363,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/synthetic-large/Truncated NG K=15",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Truncated NG K=15",
+        "method": "truncated_ng",
+        "tau": null,
+        "top_k": 15,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/synthetic-large/Truncated NG K=49",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Truncated NG K=49",
+        "method": "truncated_ng",
+        "tau": null,
+        "top_k": 49,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/synthetic-large/IPW-ODKM",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "IPW-ODKM",
+        "method": "ipw_odkm",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 9.240819590659147,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/synthetic-large/BPM-NG tau=0.25",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.25",
+        "method": "bpm",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 26.591414692994363,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/synthetic-large/Exact NG lambda_eff",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG lambda_eff",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 24.66587997319207,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 78.64320000000001,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch1/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 122.88,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch1/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 25.282902549364422,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch1/Scaled Sub-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 25.282902549364422,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch1/Scaled Sub-NG tau=0.25",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 41.54908545780369,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch1/Truncated NG K=15",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Truncated NG K=15",
+        "method": "truncated_ng",
+        "tau": null,
+        "top_k": 15,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 122.88,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch1/Truncated NG K=49",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Truncated NG K=49",
+        "method": "truncated_ng",
+        "tau": null,
+        "top_k": 49,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 122.88,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch1/IPW-ODKM",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "IPW-ODKM",
+        "method": "ipw_odkm",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 14.438780610404917,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch1/BPM-NG tau=0.25",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.25",
+        "method": "bpm",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 41.54908545780369,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch2/Exact NG",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Exact NG",
+        "method": "ng",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 122.88,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch2/BPM-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.1",
+        "method": "bpm",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 25.282902549364422,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch2/Scaled Sub-NG tau=0.1",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 25.282902549364422,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch2/Scaled Sub-NG tau=0.25",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 41.54908545780369,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch2/Truncated NG K=15",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Truncated NG K=15",
+        "method": "truncated_ng",
+        "tau": null,
+        "top_k": 15,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 122.88,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch2/Truncated NG K=49",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "Truncated NG K=49",
+        "method": "truncated_ng",
+        "tau": null,
+        "top_k": 49,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 122.88,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch2/IPW-ODKM",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "IPW-ODKM",
+        "method": "ipw_odkm",
+        "tau": null,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 14.438780610404917,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    },
+    {
+      "key": "e3tune_wide/birch2/BPM-NG tau=0.25",
+      "function": "experiments.rev1.tuning.tune:tune_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2"
+      },
+      "validation_seeds": [
+        5000,
+        5001
+      ],
+      "trial": {
+        "label": "BPM-NG tau=0.25",
+        "method": "bpm",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.08,
+          "eta_end": 0.01
+        },
+        "init": "pool"
+      },
+      "tuner": "optuna",
+      "tuner_seed": 0,
+      "n_trials": 40,
+      "updates": null,
+      "cost": 41.54908545780369,
+      "low": {
+        "eta0": 0.0001,
+        "ratio": 0.0001
+      },
+      "high": {
+        "eta0": 10.0,
+        "ratio": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,936 @@
+{
+  "script": "rev1/checks/subcut_e3.py",
+  "run_id": "20261212_151216_subcut_e3",
+  "e3_run": "20261211_204658_e3eval_full",
+  "seeds": [
+    0,
+    1
+  ],
+  "criterion": "relative gap of the final J8 <= 1e-09",
+  "units": [
+    {
+      "key": "subcut_e3/synthetic-large/s0/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.18768995425059107,
+          "eta_end": 0.00023471757077538346
+        },
+        "init": "pool",
+        "tuned_value": 47.14773465063645
+      },
+      "lams": [
+        8.0,
+        24.66587997319207
+      ],
+      "checkpoints": [
+        0,
+        12000
+      ],
+      "every": 500,
+      "cost": 6.316982052997929
+    },
+    {
+      "key": "subcut_e3/synthetic-large/s0/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.8524616675097618,
+          "eta_end": 0.0012317415857250379
+        },
+        "init": "pool",
+        "tuned_value": 46.61317413262988
+      },
+      "lams": [
+        8.0,
+        24.66587997319207
+      ],
+      "checkpoints": [
+        0,
+        12000
+      ],
+      "every": 500,
+      "cost": 6.316982052997929
+    },
+    {
+      "key": "subcut_e3/synthetic-large/s1/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.18768995425059107,
+          "eta_end": 0.00023471757077538346
+        },
+        "init": "pool",
+        "tuned_value": 47.14773465063645
+      },
+      "lams": [
+        8.0,
+        24.66587997319207
+      ],
+      "checkpoints": [
+        0,
+        12000
+      ],
+      "every": 500,
+      "cost": 6.316982052997929
+    },
+    {
+      "key": "subcut_e3/synthetic-large/s1/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "large",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.8524616675097618,
+          "eta_end": 0.0012317415857250379
+        },
+        "init": "pool",
+        "tuned_value": 46.61317413262988
+      },
+      "lams": [
+        8.0,
+        24.66587997319207
+      ],
+      "checkpoints": [
+        0,
+        12000
+      ],
+      "every": 500,
+      "cost": 6.316982052997929
+    },
+    {
+      "key": "subcut_e3/digits70k/s0/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "digits70k",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.1818930392501383,
+          "eta_end": 0.001096044439358897
+        },
+        "init": "pool",
+        "tuned_value": 121.00274737832332
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        52500
+      ],
+      "every": 500,
+      "cost": 334.5592141186877
+    },
+    {
+      "key": "subcut_e3/digits70k/s0/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "digits70k",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.30894421761923563,
+          "eta_end": 0.0052709323409696465
+        },
+        "init": "pool",
+        "tuned_value": 117.17686751851546
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        52500
+      ],
+      "every": 500,
+      "cost": 334.5592141186877
+    },
+    {
+      "key": "subcut_e3/digits70k/s1/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "digits70k",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.1818930392501383,
+          "eta_end": 0.001096044439358897
+        },
+        "init": "pool",
+        "tuned_value": 121.00274737832332
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        52500
+      ],
+      "every": 500,
+      "cost": 334.5592141186877
+    },
+    {
+      "key": "subcut_e3/digits70k/s1/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "digits70k",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.30894421761923563,
+          "eta_end": 0.0052709323409696465
+        },
+        "init": "pool",
+        "tuned_value": 117.17686751851546
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        52500
+      ],
+      "every": 500,
+      "cost": 334.5592141186877
+    },
+    {
+      "key": "subcut_e3/fashion70k/s0/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "fashion70k",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.15956100813363552,
+          "eta_end": 0.0005187441698090999
+        },
+        "init": "pool",
+        "tuned_value": 89.63441715647281
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        52500
+      ],
+      "every": 500,
+      "cost": 334.5592141186877
+    },
+    {
+      "key": "subcut_e3/fashion70k/s0/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "fashion70k",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.2317749972775973,
+          "eta_end": 0.0024624199280156886
+        },
+        "init": "pool",
+        "tuned_value": 86.065561651952
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        52500
+      ],
+      "every": 500,
+      "cost": 334.5592141186877
+    },
+    {
+      "key": "subcut_e3/fashion70k/s1/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "fashion70k",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.15956100813363552,
+          "eta_end": 0.0005187441698090999
+        },
+        "init": "pool",
+        "tuned_value": 89.63441715647281
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        52500
+      ],
+      "every": 500,
+      "cost": 334.5592141186877
+    },
+    {
+      "key": "subcut_e3/fashion70k/s1/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "fashion70k",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.2317749972775973,
+          "eta_end": 0.0024624199280156886
+        },
+        "init": "pool",
+        "tuned_value": 86.065561651952
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        52500
+      ],
+      "every": 500,
+      "cost": 334.5592141186877
+    },
+    {
+      "key": "subcut_e3/worms_64/s0/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "worms_64",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.023716117259904523,
+          "eta_end": 0.0004308390671990148
+        },
+        "init": "pool",
+        "tuned_value": 225.80112543418838
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        78750
+      ],
+      "every": 500,
+      "cost": 52.78080192527559
+    },
+    {
+      "key": "subcut_e3/worms_64/s0/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "worms_64",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.025032095119911016,
+          "eta_end": 0.0021686004303662727
+        },
+        "init": "pool",
+        "tuned_value": 225.43296756582504
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        78750
+      ],
+      "every": 500,
+      "cost": 52.78080192527559
+    },
+    {
+      "key": "subcut_e3/worms_64/s1/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "worms_64",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.023716117259904523,
+          "eta_end": 0.0004308390671990148
+        },
+        "init": "pool",
+        "tuned_value": 225.80112543418838
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        78750
+      ],
+      "every": 500,
+      "cost": 52.78080192527559
+    },
+    {
+      "key": "subcut_e3/worms_64/s1/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "worms_64",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.025032095119911016,
+          "eta_end": 0.0021686004303662727
+        },
+        "init": "pool",
+        "tuned_value": 225.43296756582504
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        78750
+      ],
+      "every": 500,
+      "cost": 52.78080192527559
+    },
+    {
+      "key": "subcut_e3/birch1/s0/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.0010625370010386237,
+          "eta_end": 1.2898673700179267e-05
+        },
+        "init": "pool",
+        "tuned_value": 0.06675015614155366
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        75000
+      ],
+      "every": 500,
+      "cost": 13.439920889586718
+    },
+    {
+      "key": "subcut_e3/birch1/s0/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.002020173636404793,
+          "eta_end": 0.0013755618814035753
+        },
+        "init": "pool",
+        "tuned_value": 0.06530668676534263
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        75000
+      ],
+      "every": 500,
+      "cost": 13.439920889586718
+    },
+    {
+      "key": "subcut_e3/birch1/s1/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.0010625370010386237,
+          "eta_end": 1.2898673700179267e-05
+        },
+        "init": "pool",
+        "tuned_value": 0.06675015614155366
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        75000
+      ],
+      "every": 500,
+      "cost": 13.439920889586718
+    },
+    {
+      "key": "subcut_e3/birch1/s1/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch1",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.002020173636404793,
+          "eta_end": 0.0013755618814035753
+        },
+        "init": "pool",
+        "tuned_value": 0.06530668676534263
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        75000
+      ],
+      "every": 500,
+      "cost": 13.439920889586718
+    },
+    {
+      "key": "subcut_e3/birch2/s0/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.0010441796463640446,
+          "eta_end": 1.4574068699542403e-06
+        },
+        "init": "pool",
+        "tuned_value": 0.02111546543077432
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        75000
+      ],
+      "every": 500,
+      "cost": 13.439920889586718
+    },
+    {
+      "key": "subcut_e3/birch2/s0/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.001570341314548865,
+          "eta_end": 5.626441260537413e-05
+        },
+        "init": "pool",
+        "tuned_value": 0.020717164279062696
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        75000
+      ],
+      "every": 500,
+      "cost": 13.439920889586718
+    },
+    {
+      "key": "subcut_e3/birch2/s1/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.0010441796463640446,
+          "eta_end": 1.4574068699542403e-06
+        },
+        "init": "pool",
+        "tuned_value": 0.02111546543077432
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        75000
+      ],
+      "every": 500,
+      "cost": 13.439920889586718
+    },
+    {
+      "key": "subcut_e3/birch2/s1/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "birch2",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.001570341314548865,
+          "eta_end": 5.626441260537413e-05
+        },
+        "init": "pool",
+        "tuned_value": 0.020717164279062696
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        75000
+      ],
+      "every": 500,
+      "cost": 13.439920889586718
+    },
+    {
+      "key": "subcut_e3/worms_2/s0/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "worms_2",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.3546897793248063,
+          "eta_end": 0.13492693754427024
+        },
+        "init": "pool",
+        "tuned_value": 0.10291575550779333
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        79200
+      ],
+      "every": 500,
+      "cost": 14.192556459403576
+    },
+    {
+      "key": "subcut_e3/worms_2/s0/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "worms_2",
+        "seed": 0
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.34624699339030285,
+          "eta_end": 0.01824531683210413
+        },
+        "init": "pool",
+        "tuned_value": 0.09248846389752759
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        79200
+      ],
+      "every": 500,
+      "cost": 14.192556459403576
+    },
+    {
+      "key": "subcut_e3/worms_2/s1/tau0.1",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "worms_2",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.1",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.1,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.3546897793248063,
+          "eta_end": 0.13492693754427024
+        },
+        "init": "pool",
+        "tuned_value": 0.10291575550779333
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        79200
+      ],
+      "every": 500,
+      "cost": 14.192556459403576
+    },
+    {
+      "key": "subcut_e3/worms_2/s1/tau0.25",
+      "function": "experiments.rev1.checks.subcut_e3:pair_unit",
+      "engine": "numba",
+      "problem": {
+        "family": "real",
+        "name": "worms_2",
+        "seed": 1
+      },
+      "trial": {
+        "label": "Scaled Sub-NG tau=0.25",
+        "method": "scale_corrected_subsampled_ng",
+        "tau": 0.25,
+        "top_k": null,
+        "lam": 8.0,
+        "schedule": {
+          "kind": "geometric",
+          "eta0": 0.34624699339030285,
+          "eta_end": 0.01824531683210413
+        },
+        "init": "pool",
+        "tuned_value": 0.09248846389752759
+      },
+      "lams": [
+        8.0
+      ],
+      "checkpoints": [
+        0,
+        79200
+      ],
+      "every": 500,
+      "cost": 14.192556459403576
+    }
+  ]
+}
